@@ -6,5 +6,7 @@ Here is the available files:
 - **Double pendulum theory (fr).pdf**: theory of pendulum kinematics and balance control, French version
 - **ComponentsList.md**: Bill of material of the machine
 - **Double Pendulum Circuit**: Folder containing the pcb (schematic + footprint) drawn on Kicad, this circuit allows to connect electrically all the parts together (motor, controller, etc.)
+- **Double Pendulum 3DParts STL**: Folder containing the 3DParts in STL format
+- **Double Pendulum Drawings PDF**: Folder containing some drawings of machined parts and drawings of assembly and sub-assembly
 
-The drawings and code will be added later.
+The code will be added later.

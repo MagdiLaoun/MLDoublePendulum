@@ -16,16 +16,55 @@
 | 014    | 1        | Driver Trinamic TMC5160-BOB        | AliExpress  | https://de.aliexpress.com/item/1005008543014443.html      |
 | 015    | 2        | Encoder 9041 1024 CPR              | AliExpress  | https://de.aliexpress.com/item/1005005857061529.html      |
 | 016    | 2        | Disc 5 mm 1024 CPR                 | AliExpress  | https://de.aliexpress.com/item/1005011704743088.html      |
-| 017    | some     | Insert nut for plastic M3          | AliExpress  | https://de.aliexpress.com/item/1005007659182107.html      |
-| 018    | some     | Insert nut for plastic M2          | AliExpress  | https://de.aliexpress.com/item/1005007659182107.html      |
-| 019    | 1        | PCB connect micro and driver       | PCBWay      | See folder Double Pendulum Circuit                        |
-| 020    | 1        | Wooden base board 800x200x16 mm    | DIY shop    |                                                           |
-| 021    | Some     | screws                             | DIY shop    |                                                           |
-|        |          |                                    |             |                                                           |
-|        |          |                                    |             |                                                           |
-|        |          |                                    |             |                                                           |
-|        |          |                                    |             |                                                           |
-|        |          |                                    |             |                                                           |
-|        |          |                                    |             |                                                           |
-|        |          |                                    |             |                                                           |
+| 017    | 1        | Bar Brass OD12 x 150 mm            | AliExpress  | https://de.aliexpress.com/item/1005008756157869.html      |
+| 018    | 1        | Bar Brass OD5 x 150 mm             | AliExpress  | https://de.aliexpress.com/item/1005008756157869.html      |
+| 019    | some     | Insert nut for plastic M3          | AliExpress  | https://de.aliexpress.com/item/1005007659182107.html      |
+| 020    | some     | Insert nut for plastic M2          | AliExpress  | https://de.aliexpress.com/item/1005007659182107.html      |
+| 021    | some     | O-Ring ID5 x OD9 x 2               | AliExpress  | https://de.aliexpress.com/item/1005008817834613.html      |
+| 051    | 1        | PCB connect micro and driver       | PCBWay      | See folder Double Pendulum Circuit                        |
+| 052    | 1        | Wooden base board 800x200x16 mm    | DIY shop    |                                                           |
+| 053    | Some     | screws                             | DIY shop    |                                                           |
+| 101    | 1        | BeltFixture                        | 3D-print    |                                                           |
+| 102    | 1        | BoxBase                            | 3D-print    |                                                           |
+| 103    | 1        | BoxCover                           | 3D-print    |                                                           |
+| 104    | 1        | Button                             | 3D-print    |                                                           |
+| 105    | 2        | MotorFlange                        | 3D-print    |                                                           |
+| 106    | 1        | MotorPulley                        | 3D-print    |                                                           |
+| 107    | 1        | PulleyFlange                       | 3D-print    |                                                           |
+| 108    | 1        | ShaftNozzle                        | 3D-print    |                                                           |
+| 109    | 1        | ShaftWasher                        | 3D-print    |                                                           |
+| 110    | 1        | Tensioner                          | 3D-print    |                                                           |
+| 111    | 1        | TensionerBase                      | 3D-print    |                                                           |
+| 112    | 1        | TensionerPulley                    | 3D-print    |                                                           |
+| 113    | 1        | ButtonRod                          | 3D-print    |                                                           |
+| 114    | 1        | CableCoverA                        | 3D-print    |                                                           |
+| 115    | 1        | CoverA                             | 3D-print    |                                                           |
+| 116    | 1        | CoverB                             | 3D-print    |                                                           |
+| 117    | 1        | HousingA                           | 3D-print    |                                                           |
+| 118    | 1        | HousingB                           | 3D-print    |                                                           |
+| 119    | 1        | JointB                             | 3D-print    |                                                           |
+| 120    | 1        | Carriage                           | 3D-print    |                                                           |
+| 151    | 1        | JointA		                         | Machined    | Aluminum, machined from Bar No 012                        |
+| 152    | 1        | PulleyHub                          | Machined    | Aluminum, machined from Bar No 012                        |
+| 153    | 1        | TensionerShaft                     | Machined    | Brass, machined from Tube No 010                          |
+| 154    | 1        | RodA                               | Machined    | Brass, machined from Bar No 011                           |
+| 155    | 1        | RodB                               | Machined    | Brass, machined from Bar No 013                           |
+| 156    | 1        | ShaftA		                         | Machined    | Brass, machined from Tube No 018                          |
+| 157    | 1        | ShaftB		                         | Machined    | Brass, machined from Tube No 018                          |
+| 158    | 1        | TubeA		                           | Machined    | Brass, machined from Tube No 010                          |
+| 159    | 1        | WeightB		                         | Machined    | Brass, machined from Bar No 017                           |
 
+## Assembly
+
+| Number | Quantity | Description                        | 
+| ------ | -------- | ---------------------------------- |
+| 201    | 1        | Double inverted pendulum           |
+| 202    | 1        | Tensioner assembly                 |
+| 203    | 1        | Circuit box assembly               | 
+| 204    | 1        | Motor's pulley assembly            |
+| 205    | 1        | Motor assembly                     |
+| 206    | 1        | Encoder A assembly                 |
+| 207    | 1        | Carriage assembly                  |
+| 208    | 1        | Rod A assembly                     |
+| 209    | 1        | Encoder B assembly                 |
+| 210    | 1        | Rod B assembly                     |
